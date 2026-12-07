@@ -14,3 +14,4 @@
 
 .place-image img[src*="chengdu-exchange-original"]{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;display:block}
 @media(max-width:650px){.place-image:has(img[src*="chengdu-exchange-original"]){height:auto;aspect-ratio:4/3;min-height:0}.place-image img[src*="chengdu-exchange-original"]{height:auto;object-fit:contain}}
+.place-image:has(img[src*="chengdu-exchange-original"]){aspect-ratio:4/3}.place-image img[src*="chengdu-exchange-original"]{filter:none}
